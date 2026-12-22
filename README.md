@@ -42,6 +42,7 @@ CShot/
 
 <!-- TODO: Add gameplay screenshot or short GIF of CShot in action -->
 
-## Contact
+## License & Contact
 
+- **License:** [MIT](LICENSE)
 - **Author:** [Alireza Sepehri](https://github.com/AlirezasDev) · [LinkedIn](https://www.linkedin.com/in/alsep/) · [alsep.ir](https://alsep.ir)
